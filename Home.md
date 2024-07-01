@@ -9,7 +9,7 @@ Amanda Marquez, Brendan McMullen, Evan Cheng, Wajiha Khan and Qilin Xie.
 #### Evan : Getting things done 
 #### Qilin: Organization
 #### Brendan: Detailed oriented thinking
-#### Wajiha : 
+#### Wajiha : Attention to details
 
 ### How can you best utilize these strengths in the execution of your project?
 We will communicate efficiently to get things done in a organized way.
@@ -20,7 +20,7 @@ We will communicate efficiently to get things done in a organized way.
 #### Evan : technical proficiency, ambiguity
 #### Qilin Xie: Handling ambiguity
 #### Brendan: Accessibility
-#### Wajiha :
+#### Wajiha : Verbal Communication
 
 ## Knowing that every person in your team needs to understand all aspects of the project, how do you plan to approach the day-to-day work?
 By reviewing the day's work at the beginning and end of each day to ensure that we are all on the same page. 
