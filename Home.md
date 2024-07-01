@@ -45,7 +45,7 @@ Qilin: 8am-5:30pst.
 Amanda: before 4pm 
 Evan: Central time: flexible,  8am 
 Brendan: 8am or 9am onward
-#### Wajiha :
+#### Wajiha: 11am-12pm est
 
 ## What platforms will you use to communicate (ie. Slack, phone …)?
 Slack, Remo
